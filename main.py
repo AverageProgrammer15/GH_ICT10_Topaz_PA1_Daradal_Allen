@@ -6,6 +6,10 @@ both_clubs = club1 & club2 # Students who belong to both clubs
 only_in_first = club1 - club2 # Students who belong in first club
 only_in_second = club2 - club1 # Students who belong in second club
 exactly_one = club1 ^ club2 #Students who are in exactly one club
+
+display(club1, target="output")
+display(club2, target="output")
+
 display(atleast_one, target="output")
 display(both_clubs, target="output")
 display(only_in_first, target="output")
